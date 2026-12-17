@@ -60,6 +60,15 @@ whole directory, not just `SKILL.md`. The specialist skills listed there are opt
 | `manager-work-report` | Build a manager-ready .docx work report for any date range from GitHub PRs and commits, timesheet, Jira and console logs: summary, week table, 3-4 lines per day, pending and blocked, with clickable links. |
 | `feature-to-prd` | Architect agent that transforms a preliminary feature document, presentation, or brief into a fully structured Product Requirements Document (PRD)... |
 | `flow-video-builder` | Build a narrated, screen-recorded video of a complete product flow: real browser recordings with a cursor and red highlight boxes, scene title cards, WhatsApp-style chat replays, an offline soft voice-over (Piper, or Maya1 on a GPU) synchronised to every click, subtitles, and an OCR scan of the finished video for real names and emails. |
+| `erpnext-functional-decisions` | Decide ERPNext process design: accounts, buying, selling, pricing, stock, serial and batch, manufacturing, subcontracting, GST and fixed assets, from the Let's Learn ERPNext series |
+| `erpnext-modules` | Module-by-module ERPNext reference, business flow and code path, for accounts, stock, manufacturing, buying, selling, assets, projects, CRM, support, quality and subcontracting |
+| `hrms-modules` | Module-by-module Frappe HR reference: leave, attendance, shifts, expenses, recruitment, performance, payroll, tax and benefits, with the real code path for each desk module |
+| `frappe-modules` | Map of Frappe Framework internals: model, database, desk, core, automation, email, printing, realtime, search, permissions, custom, integrations and testing |
+| `frappe-framework-development` | Decide how to build on Frappe: DocType design, hooks, REST, webhooks, permissions, fixtures, patches, caching, realtime and virtual doctypes |
+| `frappe-frontend-decisions` | Choose the frontend approach for a Frappe project: Vue + FrappeUI + Tailwind, Frappe Builder, or a desk form, plus Insights, CRM and payments |
+| `frappe-hr-decisions` | Decide Frappe HR and Payroll design: recruitment, leave, attendance, shifts, expenses, payroll, tax, benefits and performance |
+| `frappe-integrations` | Decide integrations and hosting: Razorpay, RazorpayX, Stripe, messaging, banking, and Frappe Cloud versus Docker versus self-hosting |
+| `frappe-courses-index` | Index of the 27 free Frappe School courses and the Build with Hussain playlists, routing each question to the skill that covers it |
 | `frappe-agentic-development` | Plan and build Frappe apps one approved end-to-end slice at a time, with fresh executors, independent QA and bounded review loops |
 | `frappe-multi-app-parallel-build` | Coordinate several parallel agent lanes building a multi-app Frappe suite on one bench; each lane runs `frappe-agentic-development` for its milestones |
 | `frappe-api` | Frappe Python and JavaScript API reference including document operations, database queries, utilities, and REST API patterns |
